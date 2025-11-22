@@ -1,0 +1,24 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data & Databases (CRITICAL: Do not upload these)
+data/
+db/
+*.duckdb
+*.db
+chroma_storage/
+
+# Media Files
+*.mp3
+*.wav
+*.m4a
+
+# IDE Settings
+.vscode/
+.idea/
